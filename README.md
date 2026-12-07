@@ -103,11 +103,9 @@ This repository is a **documentation and visual case study**, not a distributabl
 
 ## Security and privacy
 
-- Never commit API keys, passwords, SMTP credentials or PayFast secrets.
-- Do not publish customer records, order details or personal information.
-- Use redacted screenshots and sanitised examples only.
-- Keep production configuration outside version control.
-- Confirm permission before publishing any additional client-owned material.
+This is a public portfolio repository, so I have only included project information and selected screenshots. The live website's source code, database, customer and order records, and private server settings are not stored here.
+
+No passwords, API keys, email account credentials or PayFast keys are included. The admin screenshot should only be kept public if it does not reveal customer details, private order information or anything else the business would want kept private.
 
 ## Project status
 
