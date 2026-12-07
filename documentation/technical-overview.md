@@ -1,41 +1,38 @@
 # Technical Overview
 
-## Purpose
+## What the application includes
 
-This document summarises the technical areas involved in the Ghost Clothing e-commerce website for portfolio review. It describes the implementation at a feature level; it is not a substitute for source-code inspection.
+The Ghost Clothing website is a PHP and MySQL e-commerce application. The work covered these areas:
 
-## Application areas
-
-1. **Customer accounts** — registration, login, email verification and password-reset code flows.
-2. **Shopping workflow** — guest checkout, cart and checkout functionality.
+1. **Customer accounts** — registration, login, email verification and password-reset codes.
+2. **Shopping** — product browsing, cart management and guest checkout.
 3. **Payments** — PayFast integration.
-4. **Store administration** — product management, including sizes and colours.
-5. **Communications** — SMTP-based welcome email and customer-support contact paths.
-6. **Customer support** — server-side AI API integration with WhatsApp and telephone fallback.
-7. **Operations** — scheduled cron task and server configuration/hardening.
+4. **Product management** — managing products, sizes and colours.
+5. **Email and support** — SMTP welcome emails, an AI-assisted support chat and WhatsApp/telephone contact options.
+6. **Server operations** — a scheduled cron task and server configuration and hardening work.
 
-## Technology
+## Technology used
 
 - PHP 8.3
 - MySQL
 - HTML, CSS and JavaScript
 - PayFast
 - SMTP
-- Server-side AI API integration
+- Gemini-compatible AI API integration
 
-## Portfolio boundaries
+## Screenshots
 
-This repository intentionally contains documentation and approved visual evidence only. The production application's source code, live database, customer data, credentials and private business configuration are not included.
+These images show selected parts of the deployed website:
 
-The feature descriptions in this document are based on the developer's project account. Detailed implementation claims, code samples, architecture diagrams and local setup instructions should only be added after the relevant source material has been reviewed and sanitised.
-
-## Visual evidence
-
-The following screenshots document selected parts of the deployed application:
-
-- `documentation/homepage.png` — storefront homepage
+- `documentation/homepage.png` — homepage
 - `documentation/product-catalogue.png` — product catalogue
 - `documentation/shopping-cart.png` — shopping cart
-- `documentation/admin-dashboard.png` — store administration dashboard
+- `documentation/admin-dashboard.png` — admin dashboard
 
-Screenshots are intended for portfolio demonstration only. They should not expose customer information, private administration data, credentials, payment secrets or confidential business information.
+## Security and privacy
+
+This is a public portfolio repository, so I have kept it to project notes and selected screenshots. It does not contain the website's source code, live database, customer or order records, or private server configuration.
+
+Passwords, API keys, email credentials and PayFast keys are not part of this repository. The admin screenshot should only remain public if it does not show customer details, private order information or other business-sensitive data.
+
+The screenshots are examples of the website's interface. They are not evidence of a formal security audit or a guarantee that every part of the live application is secure.
