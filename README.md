@@ -1,88 +1,91 @@
 # Ghost Clothing — E-commerce Website
 
-A PHP and MySQL e-commerce website developed for Ghost Clothing, a streetwear and luxury-fashion brand. The project brings the brand's storefront and key customer shopping functions together in one web application.
+A client e-commerce website developed for **Ghost Clothing**, a streetwear clothing brand. The application provides an online shopping experience and supporting store-management functionality.
 
-> **Repository visibility:** This repository is currently private while client-owned source code and business details are being reviewed. Obtain the client's approval before making source code or screenshots public. Never commit production credentials, API keys, payment secrets, customer records, or live order data.
+> **Portfolio case study:** This repository documents my development contribution. It does not contain the production application source code. The repository is being prepared with the owner's permission to showcase the work. Screenshots and further project evidence will be added as they are approved and prepared.
 
-## Project at a glance
+## Project overview
 
-| Area | Details |
-| --- | --- |
-| Project type | Client e-commerce website |
-| Backend | PHP 8.3 |
-| Database | MySQL |
-| Frontend | HTML, CSS and JavaScript |
-| Payments | PayFast integration |
-| Email | SMTP |
-| Support | Server-side AI integration with WhatsApp and phone fallback |
-| Deployment | Live client website |
+Ghost Clothing is a PHP and MySQL web application built for a real business. The customer-facing website includes a branded storefront, product shopping, customer account access, cart and checkout functionality, and customer support.
 
-## Overview
+The project involved both customer-facing development and backend integrations needed to support day-to-day e-commerce workflows.
 
-Ghost Clothing was built to give customers an online way to discover clothing, access accounts, use a shopping cart and place orders. The application also includes administrative product-management functionality to support the store's operations.
-
-The live homepage presents the brand identity and provides navigation to the shop, account registration and login, and cart.
-
-## Implemented functionality
+## Key functionality
 
 ### Customer experience
 - Customer registration and login
 - Email verification
-- Password-reset codes
+- Password-reset code workflow
 - Guest checkout
-- Shopping cart and checkout flow
+- Shopping cart and checkout
 - Customer support chat
 - WhatsApp and telephone support fallback
 
-### Store operations
+### Store management
 - Product administration
 - Product size and colour management
-- Order and checkout workflow
-- PayFast payment integration
+- Order workflow support
 
-### Integrations and operational work
-- SMTP-based welcome email
-- Server-side AI API integration; the API key is kept server-side
+### Integrations and operations
+- PayFast payment integration
+- SMTP email delivery, including welcome emails
+- Server-side AI API integration for customer support
 - Scheduled task configured through a server cron job
-- Application hardening through server configuration
+- Server configuration and application-hardening work
 
 ## Technology
 
-- **PHP 8.3** — server-side application logic
-- **MySQL** — relational data storage
-- **HTML, CSS and JavaScript** — storefront interface and client-side behaviour
-- **PayFast** — payment integration
-- **SMTP** — transactional email delivery
-- **AI API integration** — customer-support assistance
+| Technology | Use |
+|---|---|
+| PHP 8.3 | Server-side application logic |
+| MySQL | Relational database |
+| HTML | Page structure |
+| CSS | Styling and responsive presentation |
+| JavaScript | Client-side interactions |
+| PayFast | Payment integration |
+| SMTP | Email delivery |
+| AI API | Customer-support assistance |
 
-## My contribution
+## My development contribution
 
-I contributed to the implementation of the website, working across backend functionality and customer-facing features. My work included PHP application logic, database-backed functionality, account and verification flows, guest checkout, payment integration, email delivery, product administration, support integration, and server-side configuration.
+I worked on the implementation of the website, including:
+- PHP application logic and database-backed functionality
+- Customer registration, login, email verification and password-reset flows
+- Guest checkout, cart and checkout functionality
+- PayFast integration
+- SMTP email delivery
+- Product administration for sizes and colours
+- Customer-support integration and fallback contact options
+- Server-side configuration and operational tasks
 
-This repository documents my development contribution to a client project. It does not imply that I own the Ghost Clothing brand or its business.
+This was practical client work involving the development and integration of features for a deployed business website.
 
-## Engineering considerations
+## Project evidence
 
-- Sensitive integration credentials must remain outside tracked source files.
-- Customer and order information must not be included in sample data or screenshots.
-- Payment integration must be configured with the merchant's own approved credentials.
-- Any local setup guide must use placeholder configuration and a sanitised database export.
+The following visual evidence will be added as it is prepared and approved:
 
-## Screenshots and project evidence
+- [ ] Homepage and storefront
+- [ ] Product catalogue and product details
+- [ ] Cart and checkout
+- [ ] Product administration
+- [ ] Customer-support interface
 
-Approved visual evidence will be added as it is prepared. Planned evidence includes:
-- Storefront homepage
-- Product catalogue and product details
-- Cart and checkout experience
-- Administrative product management
-- Customer-support interface
+Screenshots must not expose customer information, private administration data, credentials, payment secrets or other confidential business information.
 
-Screenshots should not expose customer details, order information, private admin data, or configuration values.
+## Architecture and implementation notes
 
-## Running locally
+The application uses PHP for server-side processing and MySQL for persistent data. External services are integrated server-side where appropriate. Sensitive credentials must be supplied through private server configuration and must never be committed to this repository.
 
-The application uses PHP and MySQL. A complete local installation guide, sanitised database schema, and example environment configuration will be added after the source tree is reviewed. Production credentials and live customer data are intentionally excluded.
+This repository is a **documentation and visual case study**, not a distributable copy of the production application. No production source code, database export or live customer/order data is included.
+
+## Security and privacy
+
+- Never commit API keys, passwords, SMTP credentials or PayFast secrets.
+- Do not publish customer records, order details or personal information.
+- Use redacted screenshots and sanitised examples only.
+- Keep production configuration outside version control.
+- Confirm permission before publishing any additional client-owned material.
 
 ## Project status
 
-The website has been implemented and deployed for the client. This repository is being prepared as a technical portfolio case study; source-code review, setup documentation, and approved screenshots are the next documentation tasks.
+The website has been implemented and deployed for the client. This repository records the project, technology and development contribution. Visual evidence and any additional approved documentation will be added in later updates.
