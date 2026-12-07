@@ -4,17 +4,37 @@ A client e-commerce website developed for **Ghost Clothing**, a streetwear cloth
 
 > **Portfolio case study:** This repository documents my development contribution with the owner's permission. It does not contain the production application source code.
 
-## Homepage preview
-
-![Ghost Clothing homepage](documentation/homepage.png)
-
-*Homepage screenshot of the deployed storefront.*
-
 ## Project overview
 
 Ghost Clothing is a PHP and MySQL web application built for a real business. The customer-facing website includes a branded storefront, product shopping, customer account access, cart and checkout functionality, and customer support.
 
 The project involved both customer-facing development and backend integrations needed to support day-to-day e-commerce workflows.
+
+## Screenshots
+
+### Homepage and storefront
+
+![Ghost Clothing homepage](documentation/homepage.png)
+
+*The deployed storefront and main customer entry point.*
+
+### Product catalogue
+
+![Ghost Clothing product catalogue](documentation/product-catalogue.png)
+
+*Product browsing and catalogue presentation.*
+
+### Shopping cart
+
+![Ghost Clothing shopping cart](documentation/shopping-cart.png)
+
+*The cart view before checkout.*
+
+### Admin dashboard
+
+![Ghost Clothing admin dashboard](documentation/admin-dashboard.png)
+
+*The store-management interface. The screenshot is included as portfolio evidence.*
 
 ## Key functionality
 
@@ -68,15 +88,12 @@ This was practical client work involving the development and integration of feat
 
 ## Project evidence
 
-The following visual evidence is included or planned for a later update:
-
 - [x] Homepage and storefront
-- [ ] Product catalogue and product details
-- [ ] Cart and checkout
-- [ ] Product administration
-- [ ] Customer-support interface
+- [x] Product catalogue
+- [x] Shopping cart
+- [x] Admin dashboard
 
-Screenshots must not expose customer information, private administration data, credentials, payment secrets or other confidential business information.
+Customer-support screenshots are not included; the selected screenshots focus on the storefront, shopping workflow and store-management interface.
 
 ## Architecture and implementation notes
 
@@ -94,4 +111,4 @@ This repository is a **documentation and visual case study**, not a distributabl
 
 ## Project status
 
-The website has been implemented and deployed for the client. This repository records the project, technology and development contribution. The homepage screenshot is included; additional approved screenshots can be added as they are prepared.
+The website has been implemented and deployed for the client. This repository records the project, technology, development contribution and selected visual evidence.
