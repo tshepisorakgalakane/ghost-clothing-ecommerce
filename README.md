@@ -2,7 +2,13 @@
 
 A client e-commerce website developed for **Ghost Clothing**, a streetwear clothing brand. The application provides an online shopping experience and supporting store-management functionality.
 
-> **Portfolio case study:** This repository documents my development contribution. It does not contain the production application source code. The repository is being prepared with the owner's permission to showcase the work. Screenshots and further project evidence will be added as they are approved and prepared.
+> **Portfolio case study:** This repository documents my development contribution with the owner's permission. It does not contain the production application source code.
+
+## Homepage preview
+
+![Ghost Clothing homepage](documentation/homepage.png)
+
+*Homepage screenshot of the deployed storefront.*
 
 ## Project overview
 
@@ -62,9 +68,9 @@ This was practical client work involving the development and integration of feat
 
 ## Project evidence
 
-The following visual evidence will be added as it is prepared and approved:
+The following visual evidence is included or planned for a later update:
 
-- [ ] Homepage and storefront
+- [x] Homepage and storefront
 - [ ] Product catalogue and product details
 - [ ] Cart and checkout
 - [ ] Product administration
@@ -88,4 +94,4 @@ This repository is a **documentation and visual case study**, not a distributabl
 
 ## Project status
 
-The website has been implemented and deployed for the client. This repository records the project, technology and development contribution. Visual evidence and any additional approved documentation will be added in later updates.
+The website has been implemented and deployed for the client. This repository records the project, technology and development contribution. The homepage screenshot is included; additional approved screenshots can be added as they are prepared.
